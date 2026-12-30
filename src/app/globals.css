@@ -230,3 +230,10 @@ button, a {
     scroll-behavior: auto !important;
   }
 }
+
+/* Invoice print: only the folio card */
+@media print {
+  body * { visibility: hidden; }
+  #folio-print, #folio-print * { visibility: visible; }
+  #folio-print { position: absolute; inset: 0; box-shadow: none; border: none; background: #fff; color: #111; }
+}

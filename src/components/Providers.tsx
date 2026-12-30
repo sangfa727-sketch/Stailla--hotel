@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from "react";
 import { dict, type DictKey, type Lang } from "@/lib/i18n";
+import { StoreProvider } from "@/lib/store";
 
 type Theme = "light" | "dark";
 
@@ -57,7 +58,7 @@ export default function Providers({ children }: { children: ReactNode }) {
 
   return (
     <ShellContext.Provider value={{ lang, setLang, theme, toggleTheme, t }}>
-      {children}
+      <StoreProvider>{children}</StoreProvider>
     </ShellContext.Provider>
   );
 }

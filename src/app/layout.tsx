@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Stailla Hotel",
-  description: "Hotel management system — Slice 0 frontend shell",
+  description: "Hotel management system — complete frontend, database pending",
 };
 
 const themeInit = `try{var t=localStorage.getItem("stailla-hotel-theme");document.documentElement.dataset.theme=t==="light"?"light":"dark";var l=localStorage.getItem("stailla-hotel-lang");if(l)document.documentElement.lang=l==="my"?"my":"en";}catch(e){document.documentElement.dataset.theme="dark";}`;
