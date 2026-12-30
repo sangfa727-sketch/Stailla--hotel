@@ -1,0 +1,5 @@
+:HL["/Stailla--hotel/_next/static/chunks/1qyc3lrao5z0g.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"reservations","h":96,"c":"$Q2"}]]
+0:{"b":"1hhVYzySlWqFq9goL808S","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

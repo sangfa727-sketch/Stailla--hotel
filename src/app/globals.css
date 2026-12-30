@@ -3,6 +3,8 @@
 /* ---- Stailla Hotel design tokens ---- */
 :root,
 html[data-theme="dark"] {
+  --font-inter: "Inter";
+  --font-noto-myanmar: "Noto Sans Myanmar";
   --bg: #0b1220;
   --bg-2: #0e1830;
   --surface: rgba(20, 30, 52, 0.72);

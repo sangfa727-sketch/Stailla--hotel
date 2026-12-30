@@ -1,15 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Noto_Sans_Myanmar } from "next/font/google";
 import type { ReactNode } from "react";
 import AppShell from "@/components/AppShell";
 import Providers from "@/components/Providers";
 import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const notoMyanmar = Noto_Sans_Myanmar({
-  subsets: ["myanmar"],
-  variable: "--font-noto-myanmar",
-});
 
 export const metadata: Metadata = {
   title: "Stailla Hotel",
@@ -20,12 +13,19 @@ const themeInit = `try{var t=localStorage.getItem("stailla-hotel-theme");documen
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html
-      lang="my"
-      data-theme="dark"
-      className={`${inter.variable} ${notoMyanmar.variable}`}
-      suppressHydrationWarning
-    >
+    <html lang="my" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
         <Providers>
