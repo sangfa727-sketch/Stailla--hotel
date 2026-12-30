@@ -13,6 +13,10 @@ export const dict = {
   settings: { my: "Settings", en: "Settings" },
   staff: { my: "ဝန်ထမ်း / Role", en: "Staff / Roles" },
   login: { my: "Login", en: "Login" },
+  navHome: { my: "ပင်မ", en: "Home" },
+  navRooms: { my: "အခန်း", en: "Rooms" },
+  navBooking: { my: "Booking", en: "Booking" },
+  navFrontDesk: { my: "ဧည့်ကြို", en: "Desk" },
   more: { my: "နောက်ထပ်", en: "More" },
   close: { my: "ပိတ်ရန်", en: "Close" },
   notConnected: {

@@ -9,14 +9,15 @@ import type { DictKey } from "@/lib/i18n";
 interface NavItem {
   href: string;
   labelKey: DictKey;
+  shortKey?: DictKey;
   icon: string;
 }
 
 const NAV: NavItem[] = [
-  { href: "/", labelKey: "dashboard", icon: "▦" },
-  { href: "/rooms", labelKey: "rooms", icon: "▤" },
-  { href: "/reservations", labelKey: "reservations", icon: "▦" },
-  { href: "/front-desk", labelKey: "frontDesk", icon: "◎" },
+  { href: "/", labelKey: "dashboard", shortKey: "navHome", icon: "▦" },
+  { href: "/rooms", labelKey: "rooms", shortKey: "navRooms", icon: "▤" },
+  { href: "/reservations", labelKey: "reservations", shortKey: "navBooking", icon: "▦" },
+  { href: "/front-desk", labelKey: "frontDesk", shortKey: "navFrontDesk", icon: "◎" },
   { href: "/guests", labelKey: "guests", icon: "◉" },
   { href: "/billing", labelKey: "billing", icon: "▧" },
   { href: "/housekeeping", labelKey: "housekeeping", icon: "✦" },
@@ -157,7 +158,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
               <span aria-hidden className="text-base leading-none">
                 {item.icon}
               </span>
-              <span className="max-w-full truncate">{t(item.labelKey)}</span>
+              <span className="max-w-full truncate">{t(item.shortKey ?? item.labelKey)}</span>
             </Link>
           ))}
           <button
