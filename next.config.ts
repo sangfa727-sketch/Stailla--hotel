@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
-// Static export for GitHub Pages (docs/ on main, served under /Stailla--hotel/).
+// Static export. GitHub Pages serves under /Stailla--hotel/ (build with
+// GITHUB_PAGES=1 and copy out/ to docs/); Vercel serves at the domain root.
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: "/Stailla--hotel",
+  basePath: process.env.GITHUB_PAGES ? "/Stailla--hotel" : "",
   trailingSlash: true,
   images: { unoptimized: true },
 };
